@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Claude Code local/per-developer settings (project-level .claude/ config is shared)
+.claude/settings.local.json
+
+
+!.gitkeep
